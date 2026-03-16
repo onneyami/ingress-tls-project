@@ -1,0 +1,13 @@
+.kube/
+.minikube/
+
+charts/
+*.tgz
+
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+*.secret.yaml
